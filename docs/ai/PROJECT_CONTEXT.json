@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "name": "Ghostgram",
+    "description": "Неофициальный клиент Telegram для iOS. Раздел дополнительных настроек, логика функций и интеграция с основным приложением разделены по модулям."
+  },
+  "snapshot": {
+    "source_commit": "2a6b08272b7da893f88986846022bafd0727df89",
+    "source_branch": "main",
+    "handover_branch": "codex/work-ai-context",
+    "date": "2026-12-20"
+  },
+  "technology_stack": [
+    "iOS",
+    "Swift",
+    "Bazel",
+    "Xcode"
+  ],
+  "entry_points": [
+    "CLAUDE.md",
+    "build-system/Make/Make.py",
+    "Ghostgram/Features/Sources/GGFeatures.swift",
+    "Ghostgram/GGCore",
+    "Ghostgram/GGSettingsUI/Sources/GGSettingsUI.swift",
+    "Ghostgram/Strings",
+    "Tests/ComposerHarness",
+    "docs/ui-testing.md"
+  ],
+  "project_memory": {
+    "entry_point": "docs/ai/AI_START_HERE.md",
+    "session_handoff": "docs/ai/AI_SESSION_HANDOFF.md",
+    "verified_decisions": "docs/ai/AI_MEMORY.md",
+    "workflows": "docs/ai/AI_WORKFLOWS.md",
+    "bootstrap": "docs/ai/AI_BOOTSTRAP_PROMPT.md"
+  },
+  "suggested_checks": [
+    "xcrun simctl list devices available iPhone"
+  ],
+  "runtime_verified": false,
+  "constraints": [
+    "Не запускай сборку, подпись, внешние действия CI или рассылку без отдельного поручения. Не используй чужие ключи и данные аккаунтов."
+  ],
+  "next_step": "На Mac проверь доступность симулятора и схемы из docs/ui-testing.md. Для задачи по редактору начни с Tests/ComposerHarness. До выбора задачи достаточно описать доступную среду."
+}

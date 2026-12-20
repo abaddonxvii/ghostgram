@@ -118,3 +118,9 @@ crop and raise `--tile-width` until the motion being judged is visible.
 Report findings with their evidence, by frame: "#23–#31 (t=0.512–0.645): the list stays at rest while the buttons
 overshoot 9 pt" names something another agent or the user can open and check. A claim about an animation without frame
 references has not been verified.
+
+## Передача контекста
+
+[Один запрос для нового ИИ](docs/ai/AI_BOOTSTRAP_PROMPT.md) · [Карта проекта](docs/ai/AI_START_HERE.md) · [Последняя передача](docs/ai/AI_SESSION_HANDOFF.md)
+
+Не запускай сборку, подпись, внешние действия CI или рассылку без отдельного поручения. Не используй чужие ключи и данные аккаунтов.

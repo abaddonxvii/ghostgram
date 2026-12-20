@@ -1,5 +1,7 @@
 # Ghostgram
 
+[Один запрос для нового ИИ](docs/ai/AI_BOOTSTRAP_PROMPT.md) · [Карта проекта](docs/ai/AI_START_HERE.md) · [Последняя передача](docs/ai/AI_SESSION_HANDOFF.md)
+
 **English** · [Русский](README.ru.md)
 
 Ghostgram is an unofficial Telegram client for iOS. It is built on the official
